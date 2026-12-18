@@ -1,0 +1,13 @@
+Metric,Value
+Input Features,62.0
+Hidden Layers,2.0
+Trainable Parameters,16385.0
+Training Samples,1539412.0
+Selected Seed,42.0
+Best Epoch,20.0
+Validation PR-AUC,0.9980048425001993
+Mean PR-AUC,0.9979529907791349
+Standard Deviation,4.6928154771147824e-05
+Final Model Training Time (s),613.8248836000021
+Total Training Time (s),1814.958780400004
+Inference Time per 10000 Flows (s),0.0034821599998394958

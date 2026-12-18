@@ -1,0 +1,12 @@
+.venv/
+data/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.npy
+*.npz!results/*.joblib
+!results/*.pth

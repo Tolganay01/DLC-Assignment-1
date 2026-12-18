@@ -1,0 +1,12 @@
+Finding,Count,Conclusion
+Total records,2830743,Full dataset loaded
+Original features,78,Original network traffic features
+Unique labels,15,Binary classification required
+Exact duplicate rows,331200,Potential data leakage
+Conflicting feature vectors,719,Ambiguous ground truth
+NaN values,1358,Requires imputation
+Infinity values,4376,Requires invalid value handling
+Negative values,2446321,Requires investigation
+Constant features,8,Provides no variation
+Duplicate features,14,Redundant information
+Corrupted labels,3,Requires encoding correction
